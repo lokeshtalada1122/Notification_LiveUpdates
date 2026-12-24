@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">LiveUpdate Lab</string>
+
+    <string name="field_title">Title – the main line in the collapsed shade, on the lock screen, and on the always-on display.</string>
+    <string name="field_caller_name">Caller name – the name on the call card in the collapsed shade, on the lock screen, and on the always-on display.</string>
+    <string name="field_text">Text – the line under the title in the collapsed shade, on the lock screen, and on the always-on display.</string>
+    <string name="field_small_icon">Small icon – the icon in the status bar and at the top of the shade.</string>
+    <string name="field_large_icon">Large icon – the picture on the right of the collapsed shade.</string>
+    <string name="field_caller_avatar">Caller avatar – the caller picture on the call card in the shade and on the lock screen.</string>
+    <string name="field_chip">Short chip text – shown in the status bar chip when promoted, keep it short (about 7 characters).</string>
+    <string name="field_call_type">Call type – chooses incoming, ongoing, or screening on the call card in the shade.</string>
+    <string name="field_call_buttons">Answer, decline, and hang-up – the call buttons in the shade. The call type chooses which ones appear.</string>
+    <string name="field_verification">Verification text – a short status next to the caller in the shade.</string>
+    <string name="field_timer">Timer – a running clock in the shade and in the status bar chip when promoted. Off hides it.</string>
+    <string name="field_call_timer">Call timer – a running clock on the call card in the shade and in the status bar chip when promoted.</string>
+    <string name="field_ongoing">Ongoing – keeps the notification in the shade until you dismiss it. A Live Update needs this.</string>
+    <string name="field_promote">Promote as Live Update – asks Android to show this in the shade, on the lock screen, and on the always-on display.</string>
+    <string name="field_actions">Action buttons – up to three buttons on the expanded notification in the shade.</string>
+    <string name="field_long_text">Long text – shown only when the notification is expanded.</string>
+    <string name="field_expanded_title">Expanded title – replaces the title in the shade when the notification is expanded.</string>
+    <string name="field_summary">Summary text – a short line in the shade header when the notification is expanded.</string>
+    <string name="field_progress">Progress – how full the bar is in the shade, on the lock screen, and on the always-on display.</string>
+    <string name="field_indeterminate">Indeterminate – a moving bar with no known amount in the shade. Progress, sections, and markers are hidden.</string>
+    <string name="field_segment_length">Section length – how long this piece of the bar is in the shade. The lengths together set the full bar.</string>
+    <string name="field_segment_color">Section color – the color of this piece of the bar in the shade, on the lock screen, and on the always-on display.</string>
+    <string name="field_point_position">Marker position – where this dot sits on the bar in the shade.</string>
+    <string name="field_point_color">Marker color – the color of this dot on the bar in the shade.</string>
+    <string name="field_tracker_icon">Tracker icon – an icon on the bar at the current progress in the shade.</string>
+    <string name="field_start_icon">Start icon – a square icon at the start of the bar in the shade.</string>
+    <string name="field_end_icon">End icon – a square icon at the end of the bar in the shade.</string>
+    <string name="field_styled">Styled by progress – parts of the bar ahead of the current progress look unfilled in the shade.</string>
+    <string name="field_metric_name">Name – the label beside this number when the notification is expanded in the shade.</string>
+    <string name="field_metric_value">Value – the number in the expanded shade. The critical one can also appear in the status bar chip.</string>
+    <string name="field_metric_unit">Unit – a short unit after the number in the expanded shade, such as km.</string>
+    <string name="field_metric_color">Semantic color – colors this number in the shade, on the lock screen, and on the always-on display when promoted.</string>
+    <string name="field_critical">Critical metric – the only reading shown on AOD and in the chip.</string>
+</resources>
